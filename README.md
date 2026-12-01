@@ -34,9 +34,10 @@
     <td valign="center" border="0">
       <p>
         I'm John Anthony from Cebu, Philippines.<br><br>
-        - 🔭 I'm currently a 3rd year BSIT student in Cebu Institute of Technology – University.<br>
-        - 📚 I'm currently interested in expanding my knowledge about game development<br>
-        - ⚡ I usually waste my time reading comics/novels or find something new to discover.
+        - I'm currently a 4th year BSIT student in Cebu Institute of Technology – University.<br>
+        - I am a Full-stack Web Developer and Game development<br>
+        - Currently aiming to gain more experience in either fields.<br>
+        - I like to discover new things.<br>
       </p>
     </td>
     <td valign="center" border="0">
